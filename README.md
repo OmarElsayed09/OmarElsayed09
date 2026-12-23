@@ -1,25 +1,44 @@
-# Omar Elsayed
-**AI Engineer | Machine Learning & Generative AI**
+# Hi, I'm Omar Elsayed
 
-I study computer science at Mansoura University and build Python applications for Arabic and English document search. My starting point for a document assistant is a question a reader can check: *Which page supports that answer?*
+**AI & Machine Learning Engineering | RAG · LLM Applications · Python**
+
+Computer Science student at Mansoura University building practical AI systems, bilingual document intelligence, and ML-powered applications. I focus on engineering workflows that can be reproduced, tested, and evaluated — not just model demos.
 
 [Portfolio](https://omar-elsayed-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/omar-elsayed/) · [Contact](https://omar-elsayed-portfolio.vercel.app/#contact)
 
-## Start here
+**Open to:** AI/ML internships, junior AI engineering roles, and freelance document-search prototypes.
 
-| Project | What to inspect |
+## Featured projects
+
+| Project | Engineering focus | Evidence & demo |
+| --- | --- | --- |
+| **[ResearchMind AI](https://github.com/OmarElsayed09/ResearchMind-AI)** | Scientific-paper RAG, hybrid retrieval, page-level citations, cross-paper comparison, FastAPI + React | [Retrieval experiments](https://github.com/OmarElsayed09/ResearchMind-AI#lexical-dense-and-hybrid-retrieval) · [Local walkthrough](https://github.com/OmarElsayed09/ResearchMind-AI#reproduce-the-local-pdf-walkthrough) |
+| **[Hotel Booking Prediction](https://github.com/OmarElsayed09/Hotel-Booking-Cancellation-ADR-Prediction)** | Cancellation classification, room-rate regression, chronological evaluation, batch inference, FastAPI dashboard | [Dataset and evaluation](https://github.com/OmarElsayed09/Hotel-Booking-Cancellation-ADR-Prediction#dataset-and-evaluation) · [Temporal experiment](https://github.com/OmarElsayed09/Hotel-Booking-Cancellation-ADR-Prediction#lightweight-chronological-experiment) |
+| **[Omar's Library](https://github.com/OmarElsayed09/omars-library)** | Arabic/English document Q&A, BM25 + dense search, scoped retrieval, local Ollama inference | [Evaluation report](https://github.com/OmarElsayed09/omars-library/blob/main/evaluation/RESULTS.md) · [Bilingual walkthrough](https://github.com/OmarElsayed09/omars-library#reproduce-the-bilingual-upload-walkthrough) |
+
+### More projects
+
+- **[Smart Emergency Incident Response](https://github.com/OmarElsayed09/smart-emergency-incident-response)** — LangGraph orchestration, evidence checks, and human approval in a simulated workflow.
+- **[MediRAG](https://github.com/OmarElsayed09/medirag-clinical-assistant)** — Hybrid guideline retrieval, citation parsing, and exploratory evaluation for an educational clinical AI prototype.
+- **[Smart Document Assistant](https://github.com/OmarElsayed09/LLM-RAG-Chatbot)** — File ingestion, FAISS semantic retrieval, and Groq generation with a Gradio interface.
+
+## Technical skills
+
+| Area | Tools & methods |
 | --- | --- |
-| [Omar’s Library](https://github.com/OmarElsayed09/omars-library) | Ask questions in Arabic or English, restrict the search to a document and open the cited page. |
-| [ResearchMind AI](https://github.com/OmarElsayed09/ResearchMind-AI) | Compare results across papers and see what happens when one paper lacks evidence. |
-| [Hotel Booking Prediction](https://github.com/OmarElsayed09/Hotel-Booking-Cancellation-ADR-Prediction) | Compare time-based cancellation and room-rate predictions against simple baselines. |
-| [Incident Response](https://github.com/OmarElsayed09/smart-emergency-incident-response) | Trace a simulated LangGraph workflow through rejection and human approval. |
-| [MediRAG](https://github.com/OmarElsayed09/medirag-clinical-assistant) | Review guideline citations in an educational prototype that requires expert review. |
-| [Smart Document Assistant](https://github.com/OmarElsayed09/LLM-RAG-Chatbot) | Trace a sample file from Gradio upload through FAISS retrieval to a Groq response. |
+| AI & retrieval | LangChain, LangGraph, Ollama, Hugging Face embeddings, BM25, FAISS, ChromaDB, Qdrant |
+| Machine learning | Python, scikit-learn, Pandas, NumPy, model selection, time-aware evaluation |
+| Application engineering | FastAPI, REST APIs, React, TypeScript, Streamlit, Gradio |
+| Engineering practices | SQLite, Docker, Git, GitHub Actions, automated tests, reproducible experiments |
 
-I work with Python, FastAPI, scikit-learn, BM25, vector search and Ollama. I’m interested in internships, junior engineering roles and freelance document-search prototypes.
+## Engineering evidence
 
-## Engineering notes
+- **ResearchMind:** On a small 15-question, document-scoped retrieval diagnostic, hybrid ranking surfaced a labeled reference page in 15/15 cases; unscoped full-library retrieval reached 10/15. These are retrieval results, not answer accuracy.
+- **Hotel ML:** A historical chronological evaluation reported cancellation F1 of 0.8017 and ADR MAE of $13.62. The bundled models were later refitted on all available data; a fresh holdout is needed to evaluate those artifacts independently.
+- **Omar's Library:** Local tests cover upload, document scope, and citation handling. The published bilingual evaluation reports language-specific retrieval and answer-quality limitations.
 
-[Reproduce the bilingual walkthrough](https://github.com/OmarElsayed09/omars-library#reproduce-the-bilingual-upload-walkthrough) · [Compare two papers](https://github.com/OmarElsayed09/ResearchMind-AI#reproduce-the-local-pdf-walkthrough) · [Verification report](https://github.com/OmarElsayed09/OmarElsayed09/blob/main/docs/PORTFOLIO-QUALITY.md)
+[Portfolio verification report](docs/PORTFOLIO-QUALITY.md)
 
-[Omar’s Library checks](https://github.com/OmarElsayed09/omars-library/actions) · [Document RAG checks](https://github.com/OmarElsayed09/LLM-RAG-Chatbot/actions) · [Emergency workflow checks](https://github.com/OmarElsayed09/smart-emergency-incident-response/actions) · [MediRAG checks](https://github.com/OmarElsayed09/medirag-clinical-assistant/actions) · [Hotel ML checks](https://github.com/OmarElsayed09/Hotel-Booking-Cancellation-ADR-Prediction/actions)
+---
+
+Interested in building useful, reliable AI systems and learning from real engineering challenges. Let's connect on [LinkedIn](https://www.linkedin.com/in/omar-elsayed/).
